@@ -1,0 +1,2 @@
+{"period_start": "2026-11-01", "period_end": "2026-12-01", "metrics": {"api_calls": 12500, "seats": 7},
+ "plan_change": {"on": "2026-11-16", "to_name": "Business", "to_base": 9900}}

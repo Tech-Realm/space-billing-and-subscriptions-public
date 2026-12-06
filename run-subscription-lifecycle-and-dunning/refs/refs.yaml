@@ -1,0 +1,3 @@
+refs:
+  - {url: "https://docs.stripe.com/billing/subscriptions/overview", rights: "public docs, referenced"}
+  - {url: "https://docs.stripe.com/billing/revenue-recovery/smart-retries", rights: "public docs, referenced"}

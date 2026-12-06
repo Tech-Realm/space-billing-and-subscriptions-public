@@ -1,0 +1,9 @@
+id: billing-and-subscriptions-public
+title: "Billing & subscriptions (usage pricing, invoices, dunning, webhooks) (public packs)"
+category: enterprise
+category_title: "Enterprise & templates"
+visibility: public-approved
+owner: waleed
+description: "Public packs from the billing-and-subscriptions space: 4 complete public packs."
+license: MIT
+env: [STRIPE_WEBHOOK_SECRET]

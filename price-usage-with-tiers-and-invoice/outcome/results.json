@@ -1,0 +1,105 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.28
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T00:27:02",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_60232a99db",
+        "secs": 0.23
+      },
+      {
+        "at": "2026-12-04T10:10:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_a028661edf",
+        "secs": 0.23
+      },
+      {
+        "at": "2026-12-04T17:56:06",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_b626e45338",
+        "secs": 0.56
+      },
+      {
+        "at": "2026-12-04T17:56:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_4dc2430563",
+        "secs": 0.4
+      },
+      {
+        "at": "2026-12-04T17:56:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_d2b856ffbd",
+        "secs": 0.42
+      },
+      {
+        "at": "2026-12-04T18:07:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_8623364cab",
+        "secs": 0.19
+      },
+      {
+        "at": "2026-12-04T18:07:55",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_f5017fe5b1",
+        "secs": 0.19
+      },
+      {
+        "at": "2026-12-04T18:07:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_b434c26beb",
+        "secs": 0.19
+      },
+      {
+        "at": "2026-12-06T14:49:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "stdlib",
+        "run": "r_fdbc75da03",
+        "secs": 0.11
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 9,
+      "total": 9
+    },
+    "route": "stdlib",
+    "run": "r_fdbc75da03",
+    "secs": 0.11,
+    "total": 2
+  }
+}

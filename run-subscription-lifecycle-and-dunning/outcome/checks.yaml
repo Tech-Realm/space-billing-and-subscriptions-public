@@ -1,0 +1,8 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: lifecycle-selftest
+    run: "python3 code/billing.py selftest outcome/fixtures"
+    expect_regex: "RESULT OK"
+  - name: invalid-transition-refused
+    run: "python3 -c \"import sys;sys.path.insert(0,'code');import billing as b\ntry:\n b.step('canceled','payment_succeeded');print('allowed')\nexcept ValueError as e:print('refused')\""
+    expect_stdout: "refused"

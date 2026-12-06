@@ -1,0 +1,37 @@
+name: verify-payment-webhooks-idempotently
+version: 1.0.0
+category: enterprise
+summary: "Verify Stripe-style signed webhooks (HMAC, timestamp tolerance) and apply each event exactly once"
+needs: {env: [STRIPE_WEBHOOK_SECRET], tools: [python3]}
+tested_with: [claude-opus-4]
+license: MIT
+rights: "Our own glue/config/code (TechRealm), MIT; upstream projects are referenced by URL under their own licences; fixtures are synthetic"
+status: tested
+public_candidate: true
+level: L2
+verification: L2
+outcome_id: verify-webhooks
+outcome: "Only genuine payment-provider events change billing state, and retries/duplicates never double-apply."
+inputs: "see spec/SPEC.md Steps; synthetic examples in outcome/fixtures"
+tools: "python3"
+compute: own
+domain_knowledge: "spec/SPEC.md + spec/source.md"
+verification_checks: "signature-and-idempotency-selftest; cli-rejects-forged"
+evidence: "outcome/results.json (run r_d91fd0b7e8, route stdlib, 2026-12-04; 2 checks passed)"
+reliability: "1/1"
+cost: "measured: ~0.2s local compute per run, API $0 (free route stdlib)"
+compatibility: "macOS 15 (author machine), Python 3.9+ stdlib; Linux expected to work, untested"
+upstream:
+  - {repo: "https://github.com/stripe/stripe-python", license: "MIT", version: "v17.1.0"}
+routes:
+  - id: stdlib
+    cost: local
+    run: "python3 code/billing.py verify-webhook body.json \"$SIG\""
+    needs: {tools: [python3], env: []}
+  - id: stripe-sdk
+    cost: local
+    needs: {tools: [python3], env: [STRIPE_WEBHOOK_SECRET]}
+    note: "pip install stripe; stripe.Webhook.construct_event"
+paid_required: false
+own_route: stdlib
+authored_by: agent:content

@@ -1,0 +1,96 @@
+{
+  "1.0.0": {
+    "at": "2026-12-06",
+    "cost": {
+      "api_usd": null,
+      "compute_secs_avg": 0.1
+    },
+    "env": "darwin-a8f040c2",
+    "failed": [],
+    "history": [
+      {
+        "at": "2026-12-04T10:10:44",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_4e9f93e373",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T17:56:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_bfccde90c3",
+        "secs": 0.11
+      },
+      {
+        "at": "2026-12-04T17:56:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_ab126802f1",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-04T17:56:07",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_002095fbd2",
+        "secs": 0.19
+      },
+      {
+        "at": "2026-12-04T18:07:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_1f248e9f1e",
+        "secs": 0.15
+      },
+      {
+        "at": "2026-12-04T18:07:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_ad952efe78",
+        "secs": 0.04
+      },
+      {
+        "at": "2026-12-04T18:07:56",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_b23996d049",
+        "secs": 0.09
+      },
+      {
+        "at": "2026-12-06T14:49:59",
+        "env": "darwin-a8f040c2",
+        "inputs": "default",
+        "ok": true,
+        "route": "lago-docker",
+        "run": "r_8c286b64c5",
+        "secs": 0.05
+      }
+    ],
+    "inputs": "default",
+    "ok": true,
+    "passed": 2,
+    "reliability": {
+      "ok": 8,
+      "total": 8
+    },
+    "route": "lago-docker",
+    "run": "r_8c286b64c5",
+    "secs": 0.05,
+    "total": 2
+  }
+}

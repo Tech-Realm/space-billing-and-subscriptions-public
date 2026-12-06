@@ -1,0 +1,4 @@
+refs:
+  - {url: "https://getlago.com/docs/guide/self-hosted/docker", rights: "public docs, referenced"}
+  - {url: "https://github.com/getlago/lago", rights: "upstream AGPL-3.0, referenced not copied"}
+  - {url: "https://github.com/killbill/killbill", rights: "upstream Apache-2.0, referenced not copied"}

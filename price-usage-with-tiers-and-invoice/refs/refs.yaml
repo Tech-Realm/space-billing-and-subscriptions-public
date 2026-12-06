@@ -1,0 +1,5 @@
+refs:
+  - {url: "https://docs.stripe.com/products-prices/pricing-models#tiered-pricing", rights: "public docs, referenced"}
+  - {url: "https://docs.getlago.com/guide/plans/charges/charge-models/graduated", rights: "public docs, referenced"}
+  - {url: "https://github.com/getlago/lago", rights: "upstream AGPL-3.0, referenced not copied"}
+  - {url: "https://github.com/killbill/killbill", rights: "upstream Apache-2.0, referenced not copied"}

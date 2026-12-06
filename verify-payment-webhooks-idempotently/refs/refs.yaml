@@ -1,0 +1,4 @@
+refs:
+  - {url: "https://docs.stripe.com/webhooks#verify-events", rights: "public docs, referenced"}
+  - {url: "https://docs.stripe.com/webhooks#handle-duplicate-events", rights: "public docs, referenced"}
+  - {url: "https://github.com/stripe/stripe-python", rights: "upstream MIT, referenced not copied"}

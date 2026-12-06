@@ -1,0 +1,8 @@
+# Run with the pack folder as the working directory (lp pack check does this).
+checks:
+  - name: billing-selftest
+    run: "python3 code/billing.py selftest outcome/fixtures"
+    expect_regex: "RESULT OK"
+  - name: invoice-cli
+    run: "python3 code/billing.py invoice outcome/fixtures/plan.json outcome/fixtures/usage.json"
+    expect_regex: "\"total\": 36850"
